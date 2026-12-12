@@ -63,14 +63,17 @@
 
 ## Проверка (не требуется для сдачи)
 
-В папке лежат вспомогательные файлы:
+В папке лежат вспомогательные файлы на Node.js (без зависимостей, только стандартная библиотека):
 
-- `mock_server.py` — мини-мок библиотеки на `http://localhost:3000` (только чтобы прогнать коллекцию);
-- `validate_collection.py` — проверка структуры коллекции по критериям задания;
+- `generate_collection.js` — генератор самой коллекции (повторная сборка даёт тот же JSON);
+- `mock_server.js` — мини-мок библиотеки на `http://localhost:3000` (только чтобы прогнать коллекцию);
+- `validate_collection.js` — проверка структуры коллекции по критериям задания;
 - `newman_run.log` — лог реального прогона.
 
 ```bash
-python mock_server.py 3000
+node generate_collection.js          # пересобрать JSON коллекции
+node validate_collection.js          # статическая проверка по критериям
+node mock_server.js 3000             # мок в отдельном терминале
 npx newman run "Skypro Library API.postman_collection.json"
 ```
 
