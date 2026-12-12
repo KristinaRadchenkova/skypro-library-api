@@ -78,3 +78,17 @@ npx newman run "Skypro Library API.postman_collection.json"
 ```
 
 Результат прогона: 13 запросов, 33 assertion, 0 failed.
+
+## Сервер (Express.js + MongoDB)
+
+В папке [`server/`](server/README.md) — реализация этого же API на Express.js и MongoDB
+(следующее домашнее задание): пользователи и книги, валидация моделей, 404/500,
+CORS для localhost и логирование запросов.
+
+```bash
+cd server
+npm install
+npm run dev        # или npm start
+```
+
+Адрес: `http://127.0.0.1:3005`. Подключение к MongoDB — через `.env`.
