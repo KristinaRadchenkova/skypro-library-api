@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 'use strict';
 /**
- * Проверка коллекции Postman по критериям задания.
+ * Переделка из Питона на JS 
+ * Проверка коллекции Postman.
  * Использование: node validate_collection.js <collection.json>
  */
 const fs = require('node:fs');
