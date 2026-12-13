@@ -10,9 +10,10 @@ import bookRoutes from './routes/book.routes.js';
 export const createApp = () => {
   const app = express();
 
+  // логгер первым: логируется каждый запрос, включая CORS-preflight и битый JSON
+  app.use(requestLogger);
   app.use(cors(corsOptions));
   app.use(express.json());
-  app.use(requestLogger);
 
   app.use('/users', userRoutes);
   app.use('/books', bookRoutes);
