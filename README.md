@@ -81,9 +81,9 @@ npx newman run "Skypro Library API.postman_collection.json"
 
 ## Сервер (Express.js + MongoDB)
 
-В папке [`server/`](server/README.md) — реализация этого же API на Express.js и MongoDB
-(следующее домашнее задание): пользователи и книги, валидация моделей, 404/500,
-CORS для localhost и логирование запросов.
+В папке [`server/`](server/README.md) — реализация этого же API на Express.js и MongoDB:
+модели пользователей и книг с валидацией, ответы `404` и `500` в JSON, CORS для localhost,
+логирование каждого запроса с точным `originalUrl`.
 
 ```bash
 cd server

@@ -97,7 +97,8 @@ MongoDB должна быть запущена локально на `27017`. Е
 - `src/middlewares/cors.middleware.js` — разрешены запросы с `localhost` и
   `127.0.0.1` на любом порту (и запросы без `Origin`: curl, Postman).
 - `src/middlewares/logger.middleware.js` — одна строка на запрос:
-  `GET /users/65f… 200 3.1ms`, с точным `originalUrl`.
+  `GET /users/65f… 200 3.1ms`, с точным `originalUrl`. Логгер подключён первым,
+  поэтому в лог попадают и preflight-запросы CORS, и запросы с битым JSON.
 
 ## Структура
 
